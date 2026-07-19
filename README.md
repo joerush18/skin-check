@@ -1,10 +1,10 @@
-# Tvisha Skin Care — AI Skin Analysis
+# Skin Test — AI Skin Analysis
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
 ![Flask](https://img.shields.io/badge/Flask-Web_App-green)
 ![PyTorch](https://img.shields.io/badge/PyTorch-Deep_Learning-red)
 
-# Tvisha Skin Care — AI Skin Analysis
+# Skin Test — AI Skin Analysis
 
 A Flask web application that uses a trained EfficientNet-B0 model to detect 8 skin conditions and provide personalized product recommendations.
 
@@ -13,7 +13,7 @@ A Flask web application that uses a trained EfficientNet-B0 model to detect 8 sk
 ## Project Structure
 
 ```
-tvisha/
+skin-test/
 ├── main.py                          # Flask app entry point
 ├── model_inference.py               # EfficientNet-B0 model loading & inference
 ├── recommendation_engine.py         # CSV-driven recommendation system
@@ -50,7 +50,7 @@ uv --version
 
 **Step 2: Navigate to project folder**
 ```powershell
-cd C:\path\to\tvisha
+cd C:\path\to\skin-test
 ```
 
 **Step 3: Create virtual environment**

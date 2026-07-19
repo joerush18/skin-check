@@ -8,7 +8,7 @@ from model_inference import load_model, predict
 from recommendation_engine import get_recommendation
 
 app = Flask(__name__, template_folder="Templates")
-app.secret_key = os.environ.get("SECRET_KEY", "tvisha-dev-secret")
+app.secret_key = os.environ.get("SECRET_KEY", "skin-test-dev-secret")
 
 MODEL_PATH = "best_skin_model_8class.pth"
 

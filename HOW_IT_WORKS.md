@@ -1,4 +1,4 @@
-# How Tvisha Skin Analysis Works
+# How Skin Test Analysis Works
 ### A plain-English guide — no technical background required
 
 ---
@@ -21,7 +21,7 @@
 
 ## 1. The Big Picture
 
-Tvisha Skin is a web application that looks at a photograph of your skin and tells you which of 8 common skin conditions is most visible in that photo. It then explains its reasoning and gives personalised skincare advice.
+Skin Test is a web application that looks at a photograph of your skin and tells you which of 8 common skin conditions is most visible in that photo. It then explains its reasoning and gives personalised skincare advice.
 
 Here is the entire journey in one sentence:
 
@@ -286,7 +286,7 @@ For each condition the table stores:
 |---|---|
 | **Explanation** | A plain description of what the condition is and what causes it |
 | **Recommended ingredients** | Clinically studied ingredients known to help this condition |
-| **Suggested products** | Specific Tvisha product formulations |
+| **Suggested products** | Specific Skin Test product formulations |
 | **Skincare advice** | Daily routine steps and lifestyle tips |
 
 ### How the lookup works
@@ -340,7 +340,7 @@ As noted in Section 6, a 70% confidence score means the model is more certain ab
 |---|---|
 | **AI / Artificial Intelligence** | A computer program that learns from examples rather than following hand-written rules |
 | **Neural network** | A layered mathematical structure that transforms data progressively to extract patterns |
-| **EfficientNet-B0** | The specific pre-trained neural network architecture used in Tvisha Skin |
+| **EfficientNet-B0** | The specific pre-trained neural network architecture used in Skin Test |
 | **Training** | The process of adjusting the model's internal settings by exposing it to labelled examples |
 | **Dataset** | The collection of labelled photographs used to train the model |
 | **Epoch** | One complete pass through the entire training dataset |
@@ -361,4 +361,4 @@ As noted in Section 6, a 70% confidence score means the model is more certain ab
 
 ---
 
-*Document version: 1.0 — Tvisha Skin Analysis System*
+*Document version: 1.0 — Skin Test Analysis System*
