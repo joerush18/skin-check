@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap');
+
+:root {
+  --brand:      #c4836a;
+  --brand-dark: #3a2419;
+  --brand-muted:#8a6a5a;
+  --cream:      #f9f4ee;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+/* Brand button */
+.btn-brand {
+  background-color: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+}
+.btn-brand:hover,
+.btn-brand:focus {
+  background-color: var(--brand-dark);
+  border-color: var(--brand-dark);
+  color: #fff;
+}
+
+/* Brand badge / background */
+.bg-brand { background-color: var(--brand) !important; }
+
+/* Brand text */
+.text-brand { color: var(--brand) !important; }
+
+/* Auth card polish */
+.auth-view .card {
+  border-radius: 1.5rem;
+}
