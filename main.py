@@ -9,6 +9,7 @@ from recommendation_engine import get_recommendation
 
 app = Flask(__name__, template_folder="Templates")
 app.secret_key = os.environ.get("SECRET_KEY", "skin-test-dev-secret")
+app.config["MAX_CONTENT_LENGTH"] = 10 * 1024 * 1024  # reject >10 MB uploads before reading them
 
 MODEL_PATH = "best_skin_model_8class.pth"
 
@@ -23,6 +24,12 @@ except FileNotFoundError as e:
 @app.route("/")
 def index():
     return render_template("index.html")
+
+
+@app.errorhandler(413)
+def too_large(_):
+    flash("File too large. Maximum size is 10 MB.")
+    return redirect(url_for("index"))
 
 
 @app.route("/analyze", methods=["POST"])

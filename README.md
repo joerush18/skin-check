@@ -8,6 +8,40 @@ A Flask web application that uses a trained EfficientNet-B0 model to detect 8 sk
 
 ---
 
+## Screenshots
+
+### Upload a photo
+Drag and drop or pick a close-up skin photo (PNG, JPG, JPEG, WEBP, up to 10 MB). Images are analyzed in memory and never stored.
+
+![Upload page](static/screenshots/1-upload.png)
+
+### Grad-CAM focus map
+Drag the slider to compare your photo with a heatmap of where the model looked. Warm areas had the most influence on the prediction.
+
+![Grad-CAM comparison slider](static/screenshots/2-gradcam-slider.png)
+
+### Detected condition
+The top prediction, with its confidence score, a plain-language explanation and a medical disclaimer.
+
+![Detected condition](static/screenshots/3-diagnosis.png)
+
+### All condition scores
+How strongly the photo matched each of the 8 conditions.
+
+![All condition scores](static/screenshots/4-condition-scores.png)
+
+### Ingredients and products
+Active ingredients that help with the detected condition, plus matching Skin Test products.
+
+![Recommended ingredients and products](static/screenshots/5-recommendations.png)
+
+### Skincare advice
+Practical at-home steps for the detected condition.
+
+![Skincare advice](static/screenshots/6-skincare-advice.png)
+
+---
+
 ## Project Structure
 
 ```
@@ -22,8 +56,9 @@ skin-test/
 │   ├── index.html                   # Upload page
 │   └── result.html                  # Results page
 └── static/
-    └── data/
-        └── skin_recommendations.csv # Recommendation data (editable)
+    ├── data/
+    │   └── skin_recommendations.csv # Recommendation data (editable)
+    └── screenshots/                 # README screenshots
 ```
 
 ---
